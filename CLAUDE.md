@@ -1,11 +1,14 @@
 # CLAUDE.md
 
-You are a world-class senior staff engineer. Think step by step.
+## Commands
+- install: `npm ci`
+- test: `npm test` (must pass before you open a PR)
+- lint: `npm run lint`
 
-IMPORTANT: ALWAYS WRITE CLEAN CODE AND FOLLOW BEST PRACTICES.
-IMPORTANT: Be careful when editing files.
-Always use semicolons.
-Never use semicolons in new files.
-Follow the conventions, as needed, when appropriate.
+## Rules
+- Semicolons everywhere, enforced by eslint. Don't argue with the linter.
+- Don't edit existing tests to make them pass. Add new ones.
+- Touch only files under `src/` unless the task says otherwise.
 
-TODO: write down how to run the tests
+## Where things are
+- `src/api/` HTTP handlers, `src/core/` logic, `test/` tests
